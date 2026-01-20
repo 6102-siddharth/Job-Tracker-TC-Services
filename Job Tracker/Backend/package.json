@@ -1,0 +1,17 @@
+{
+  "name": "job-tracker-backend",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@fastify/cors": "^9.0.0",
+    "dotenv": "^16.4.0",
+    "fastify": "^4.26.0",
+    "fastify-multer": "^2.0.3",
+    "openai": "^4.28.0",
+    "pdf-parse": "^1.1.1"
+  }
+}
